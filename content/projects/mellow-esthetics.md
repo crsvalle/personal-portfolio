@@ -3,9 +3,9 @@ title: Bare Kare Studio
 summary: A booking and admin management app for a waxing and beauty studio, with scheduling and Stripe deposits.
 image: bare-kare-studio.png
 author: 'crsvall'
-publishedAt: '2026-10-02'
-status: current
-link: 'https://github.com/crsvalle/REPO-NAME'
+publishedAt: '2026-10-03'
+status: completed
+link: 'https://github.com/crsvalle/'
 technology:
   - Next.js
   - React
