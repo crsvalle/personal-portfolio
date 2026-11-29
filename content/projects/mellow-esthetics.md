@@ -5,7 +5,7 @@ image: bare-kare-studio.png
 author: 'crsvall'
 publishedAt: '2026-10-03'
 status: completed
-link: 'https://github.com/crsvalle/'
+link: 'https://barekarestudio.com/'
 technology:
   - Next.js
   - React
