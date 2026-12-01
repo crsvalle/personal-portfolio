@@ -3,7 +3,7 @@ title: Keepsake
 summary: A full-stack application for storing and managing your keepsakes.
 image: keepsake.png
 author: 'Cristian Valle'
-publishedAt: '2024-01-12'
+publishedAt: '2024-04-12'
 status: completed
 link: "https://keepssake.netlify.app/"
 technology:

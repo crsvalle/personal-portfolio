@@ -3,7 +3,7 @@ title: Raffles
 summary: A mini lottery ticket application where users can participate and create raffles without creating an account.
 image: raffles.png
 author: 'Cristian Valle'
-publishedAt: '2024-04-23'
+publishedAt: '2024-01-20'
 status: completed
 link: 'https://github.com/crsvalle/raffles-front-end'
 technology:
